@@ -101,8 +101,8 @@ BC.NET_QuanLyKTX/
 
 | Vai trò | Tên đăng nhập | Mật khẩu |
 |---|---|---|
-| Admin | `admin` | `admin123` |
-| Quản lý | `quanly1` | `quanly123` |
+| Admin | `admin` | `admin` |
+| Quản lý | `nhanvien` | `123456` |
 
 ---
 
