@@ -1,0 +1,11 @@
+D:\BC.NET_QuanLyKTX\DAL\bin\Debug\DAL.dll
+D:\BC.NET_QuanLyKTX\DAL\bin\Debug\DAL.pdb
+D:\BC.NET_QuanLyKTX\DAL\bin\Debug\DTO.dll
+D:\BC.NET_QuanLyKTX\DAL\bin\Debug\System.Data.SqlClient.dll
+D:\BC.NET_QuanLyKTX\DAL\bin\Debug\DTO.pdb
+D:\BC.NET_QuanLyKTX\DAL\bin\Debug\System.Data.SqlClient.xml
+D:\BC.NET_QuanLyKTX\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\BC.NET_QuanLyKTX\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\BC.NET_QuanLyKTX\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\BC.NET_QuanLyKTX\DAL\obj\Debug\DAL.dll
+D:\BC.NET_QuanLyKTX\DAL\obj\Debug\DAL.pdb
