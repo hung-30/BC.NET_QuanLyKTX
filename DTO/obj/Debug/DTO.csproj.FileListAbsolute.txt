@@ -1,6 +1,0 @@
-D:\BC.NET_QuanLyKTX\DTO\bin\Debug\DTO.dll
-D:\BC.NET_QuanLyKTX\DTO\bin\Debug\DTO.pdb
-D:\BC.NET_QuanLyKTX\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
-D:\BC.NET_QuanLyKTX\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
-D:\BC.NET_QuanLyKTX\DTO\obj\Debug\DTO.dll
-D:\BC.NET_QuanLyKTX\DTO\obj\Debug\DTO.pdb

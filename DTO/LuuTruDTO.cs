@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace DTO
+namespace QuanLyKTX.DTO
 {
     public class PhongDTO
     {
@@ -8,7 +8,9 @@ namespace DTO
         public string TenPhong { get; set; }
         public string MaToa { get; set; }
         public string MaLoai { get; set; }
+        public int SucChua { get; set; }
         public int SoGiuongTrong { get; set; }
+        public decimal GiaPhong { get; set; }
         public string TrangThai { get; set; }
     }
 

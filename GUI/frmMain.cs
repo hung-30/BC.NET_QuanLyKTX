@@ -40,10 +40,22 @@ namespace QuanLyKTX.GUI
             frm.ShowDialog(this);
         }
 
-        private void btnAnPlaceholder_Click(object sender, EventArgs e)
+        private void btnToaNhaPhong_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Chức năng này thuộc Module của thành viên Nguyễn Xuân An.",
-                "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            using var frm = new frmQuanLyPhong();
+            frm.ShowDialog(this);
+        }
+
+        private void btnSinhVien_Click(object sender, EventArgs e)
+        {
+            using var frm = new frmQuanLySinhVien();
+            frm.ShowDialog(this);
+        }
+
+        private void btnXepPhong_Click(object sender, EventArgs e)
+        {
+            using var frm = new frmXepPhong();
+            frm.ShowDialog(this);
         }
 
         private void btnLogout_Click(object sender, EventArgs e)

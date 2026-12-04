@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
-using BUS;
-using DTO;
+using QuanLyKTX.BUS;
+using QuanLyKTX.DTO;
 
-namespace GUI
+namespace QuanLyKTX.GUI
 {
     public partial class frmQuanLySinhVien : Form
     {

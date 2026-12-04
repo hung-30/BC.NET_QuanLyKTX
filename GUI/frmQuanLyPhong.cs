@@ -2,10 +2,10 @@
 using System.Data;
 using System.Drawing;
 using System.Windows.Forms;
-using BUS;
-using DTO;
+using QuanLyKTX.BUS;
+using QuanLyKTX.DTO;
 
-namespace GUI
+namespace QuanLyKTX.GUI
 {
     public partial class frmQuanLyPhong : Form
     {
@@ -66,6 +66,7 @@ namespace GUI
         {
             DataRowView selectedLoai = (DataRowView)cboLoaiPhong.SelectedItem;
             int sucChua = Convert.ToInt32(selectedLoai["SucChua"]);
+            decimal giaPhong = Convert.ToDecimal(selectedLoai["GiaPhong"]);
 
             PhongDTO p = new PhongDTO
             {
@@ -75,7 +76,7 @@ namespace GUI
                 MaLoai = cboLoaiPhong.SelectedValue.ToString()
             };
 
-            string res = bus.ThemPhong(p, sucChua);
+            string res = bus.ThemPhong(p, sucChua, giaPhong);
             if (res == "OK")
             {
                 MessageBox.Show("Thêm phòng thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -87,12 +88,18 @@ namespace GUI
 
         private void btnSua_Click(object sender, EventArgs e)
         {
+            DataRowView selectedLoai = (DataRowView)cboLoaiPhong.SelectedItem;
+            int sucChua = Convert.ToInt32(selectedLoai["SucChua"]);
+            decimal giaPhong = Convert.ToDecimal(selectedLoai["GiaPhong"]);
+
             PhongDTO p = new PhongDTO
             {
                 MaPhong = txtMaPhong.Text.Trim(),
                 TenPhong = txtTenPhong.Text.Trim(),
                 MaToa = cboToaNha.SelectedValue.ToString(),
                 MaLoai = cboLoaiPhong.SelectedValue.ToString(),
+                SucChua = sucChua,
+                GiaPhong = giaPhong,
                 TrangThai = cboTrangThai.Text
             };
 

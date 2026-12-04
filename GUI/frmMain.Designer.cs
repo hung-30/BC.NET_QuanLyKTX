@@ -77,19 +77,19 @@ namespace QuanLyKTX.GUI
             btnToaNhaPhong.Location = new Point(24, 42);
             btnToaNhaPhong.Size = new Size(295, 52);
             btnToaNhaPhong.Text = "Quản lý Tòa nhà & Phòng";
-            btnToaNhaPhong.Click += btnAnPlaceholder_Click;
+            btnToaNhaPhong.Click += btnToaNhaPhong_Click;
 
             btnSinhVien.Font = new Font("Segoe UI", 10F);
             btnSinhVien.Location = new Point(24, 112);
             btnSinhVien.Size = new Size(295, 52);
             btnSinhVien.Text = "Quản lý Hồ sơ Sinh viên";
-            btnSinhVien.Click += btnAnPlaceholder_Click;
+            btnSinhVien.Click += btnSinhVien_Click;
 
             btnXepPhong.Font = new Font("Segoe UI", 10F);
             btnXepPhong.Location = new Point(24, 182);
             btnXepPhong.Size = new Size(295, 52);
             btnXepPhong.Text = "Nghiệp vụ Xếp / Trả phòng";
-            btnXepPhong.Click += btnAnPlaceholder_Click;
+            btnXepPhong.Click += btnXepPhong_Click;
 
             grpAn.Controls.AddRange(new Control[] { btnToaNhaPhong, btnSinhVien, btnXepPhong });
 

@@ -1,26 +1,28 @@
 ﻿using System;
 using System.Data;
-using DAL;
-using DTO;
+using QuanLyKTX.DAL;
+using QuanLyKTX.DTO;
 
-namespace BUS
+namespace QuanLyKTX.BUS
 {
     public class LuuTruBUS
     {
-        private LuuTruDAL dal = new LuuTruDAL();
+        private readonly LuuTruDAL dal = new LuuTruDAL();
 
         // ================= 1. NGHIỆP VỤ PHÒNG =================
         public DataTable GetDanhSachPhong() => dal.GetDanhSachPhong();
         public DataTable GetToaNha() => dal.GetToaNha();
         public DataTable GetLoaiPhong() => dal.GetLoaiPhong();
 
-        public string ThemPhong(PhongDTO p, int sucChuaMacDinh)
+        public string ThemPhong(PhongDTO p, int sucChuaMacDinh, decimal giaPhong = 800000m)
         {
             if (string.IsNullOrWhiteSpace(p.MaPhong) || string.IsNullOrWhiteSpace(p.TenPhong))
                 return "Mã phòng và tên phòng không được để trống!";
 
+            p.SucChua = sucChuaMacDinh;
             p.SoGiuongTrong = sucChuaMacDinh;
-            p.TrangThai = "Còn chỗ";
+            p.GiaPhong = giaPhong;
+            p.TrangThai = "Trống";
             return dal.ThemPhong(p) ? "OK" : "Thêm phòng thất bại (có thể trùng mã phòng)!";
         }
 

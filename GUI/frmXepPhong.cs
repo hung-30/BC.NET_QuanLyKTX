@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
-using BUS;
+using QuanLyKTX.BUS;
 
-namespace GUI
+namespace QuanLyKTX.GUI
 {
     public partial class frmXepPhong : Form
     {
