@@ -197,6 +197,7 @@ namespace QuanLyKTX.GUI
             // 
             // lblTongHD
             // 
+            lblTongHD.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lblTongHD.AutoSize = true;
             lblTongHD.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             lblTongHD.Location = new Point(18, 621);
@@ -207,6 +208,7 @@ namespace QuanLyKTX.GUI
             // 
             // lblDaThu
             // 
+            lblDaThu.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lblDaThu.AutoSize = true;
             lblDaThu.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             lblDaThu.ForeColor = Color.FromArgb(22, 163, 74);
@@ -218,6 +220,7 @@ namespace QuanLyKTX.GUI
             // 
             // lblConNo
             // 
+            lblConNo.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             lblConNo.AutoSize = true;
             lblConNo.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             lblConNo.ForeColor = Color.FromArgb(220, 38, 38);
@@ -229,6 +232,7 @@ namespace QuanLyKTX.GUI
             // 
             // btnDaThu
             // 
+            btnDaThu.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnDaThu.BackColor = Color.FromArgb(22, 163, 74);
             btnDaThu.FlatStyle = FlatStyle.Flat;
             btnDaThu.ForeColor = Color.White;
@@ -243,6 +247,7 @@ namespace QuanLyKTX.GUI
             // 
             // btnConNo
             // 
+            btnConNo.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnConNo.BackColor = Color.FromArgb(220, 38, 38);
             btnConNo.FlatStyle = FlatStyle.Flat;
             btnConNo.ForeColor = Color.White;
@@ -321,6 +326,7 @@ namespace QuanLyKTX.GUI
             // 
             // lblTongNam
             // 
+            lblTongNam.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lblTongNam.AutoSize = true;
             lblTongNam.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
             lblTongNam.ForeColor = Color.FromArgb(30, 64, 175);
